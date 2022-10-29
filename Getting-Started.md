@@ -8,19 +8,18 @@ Download this repository then...
 
 - `yarn` to install dependencies
 - `yarn start` to start development
-- `yarn build` to package your app in a zip
 
 ---
 
 ## Version control your app
 
-Create a new branch "`app-{appid}`".
+Create a new branch "`apps/{appid}`".
 
-- This branch will never be merged into main.
+- This branch will live forever.
 - This branch will hold all the stuff you've added regarding your app.
-- All branches with "`app-`" in their name should be runnable with `yarn start` command.
+- All branches with "`apps/`" in their name should be runnable with `yarn start` command.
 
-_If there is updates to the SDK you can merge the SDK into your branch or rebase onto main to get the latest setup._
+_If there is updates to the SDK you can merge the SDK into your branch or rebase onto SDK to get the latest setup._
 
 ---
 
