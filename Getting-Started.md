@@ -13,7 +13,7 @@ Download this repository then...
 
 ## Version control your app
 
-Create a new branch "`apps/{appid}`".
+Create a new branch "`apps/{appid}`" (PRO tip: checkout a boilerplate to get things started faster and then create a new branch from there!).
 
 - This branch will live forever.
 - This branch will hold all the stuff you've added regarding your app.
