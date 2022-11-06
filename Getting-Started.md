@@ -17,7 +17,7 @@ Create a new branch "`apps/{appid}`" (PRO tip: checkout a boilerplate to get thi
 
 - This branch will live forever.
 - This branch will hold all the stuff you've added regarding your app.
-- All branches with "`apps/`" in their name should be runnable with `yarn start` command.
+- All branches with "`apps/`" in their name should be runnable with `yarn start open` command.
 
 _If there is updates to the SDK you can merge the SDK into your branch or rebase onto SDK to get the latest setup._
 
